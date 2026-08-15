@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 工具运行时产物
+.tagger_backup_*.json
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 测试临时文件
+test_album/
